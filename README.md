@@ -1,5 +1,5 @@
 # Hi, I'm Monirul Islam 👋
-Diploma in Electronics Engineering student at **Rajshahi Polytechnic Institute** (5th Semester). Passionate about Robotics, Autonomous Systems, and AI-driven Hardware Prototyping.
+Diploma in Electronics Engineering student at **Rajshahi Polytechnic Institute** . Passionate about Robotics, Autonomous Systems, and AI-driven Hardware Prototyping.
 
 ## 🏆 Key Achievements
 * **🥇 Champion** | Regional Skill Competition (Rajshahi Region) - Organized by ASSET Project & DTE
