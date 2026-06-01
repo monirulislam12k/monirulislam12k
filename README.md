@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Monirul Islam 👋
+Diploma in Electronics Engineering student at **Rajshahi Polytechnic Institute** (5th Semester). Passionate about Robotics, Autonomous Systems, and AI-driven Hardware Prototyping.
 
-<!--
-**monirulislam12k/monirulislam12k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🏆 Key Achievements
+* **🥇 Champion** | Regional Skill Competition (Rajshahi Region) - Organized by ASSET Project & DTE
+* **🥉 3rd Place** | 47th National Science and Technology Week - Ministry of Science and Technology, Bangladesh
 
-Here are some ideas to get you started:
+## 🛠️ Technical Skills
+* **Languages & Hardware:** Embedded C, C++, Microcontrollers (Arduino, ESP32, TPA3116D2)
+* **Core Areas:** Circuit Design, IoT Architecture, Embedded Systems, Hardware Troubleshooting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Featured Engineering Projects
+*(Soon I will add my MP5 Bluetooth Amplifier, Robotics, and IoT projects here with full schematics!)*
+
+---
+📬 Connect with me on [LinkedIn](https://www.linkedin.com/in/monirul-islam-916421398/)
